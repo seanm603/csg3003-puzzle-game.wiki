@@ -21,7 +21,7 @@
 
 Frosty’s Hat is a weekender’s project bringing a childhood classic to life. It’s gameplay will feature a magical journey involving mastery of the art of wind manipulation. The player will feel exhilaration as they navigate through dynamically shifting landscapes, utilizing precise controls and strategic maneuvers to ensure the hat's safe passage. This game promises an immersive experience, blending challenging gameplay with a heartwarming narrative, all while showcasing the magic of the winter season.
 
-### X-statement
+## X-statement
 
 Combine the precision of platforming with the cerebral delight of puzzle-solving.
 
