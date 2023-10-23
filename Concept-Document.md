@@ -1,6 +1,8 @@
 # Frosty’s Hat
 
-**Developed by:** McLaughlin
+**Developed by:** Sean McLaughlin
+
+**Assets created by:** [TurkCheeps](https://assetstore.unity.com/publishers/4522) and [Broken Vector](https://assetstore.unity.com/publishers/12124)
 
 **Version:** 0.2.0
 
@@ -53,6 +55,11 @@ The player is meant to return the hat to Frosty’s head in as few hits as possi
 
 The story takes place in a whimsical, snowy, small town and guides the player through dynamic landscapes depicting the challenges Frosty faces in keeping his hat secure on his head. The journey is difficult, but rewarding as the player endures unpredictable weather elements, makes friends with characters, and avoid enemies that are after Frosty’s miraculous hat.
 
+![High-Level-Overview](https://github.com/seanm603/csg3003-puzzle-game/assets/68670448/4630df73-c752-4c62-b5fd-f9f94dc2aca5)
+
+
 ## Player’s Role
 
 The player controls the wind’s direction and power to guide Frosty's magical hat back to its rightful place atop his snow-laden head. The challenges will require that the player understand the ways in which they can use the wind which they learn through trial and error in previous phases on the level. The player will be able to bounce the hat off interactive elements of the landscape in order to get around certain obstacles. Other obstacles will prove to be fatal.
+
+![Player-Controls](https://github.com/seanm603/csg3003-puzzle-game/assets/68670448/9a6bd5dd-5d70-4c73-919d-2788cee23e75)
